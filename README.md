@@ -1,3 +1,3 @@
-Background: Factors influencing the early-life skin microbiome, and the association with atopic dermatitis (AD), are relatively unexplored. 
+Background: This is the R code used to generate results in Broderick et al. 2026 "Associations between early-life exposures and the infant skin microbiome". 
 Objective: To evaluate associations with the infant skin microbiome during the first year of life.
 Methods: 3-month-old infants from the Enquiring About Tolerance (EAT) birth cohort were examined for AD at enrolment, 1 and 3 years of age. Parent-completed questionnaires, trans-epidermal water loss (TEWL), and filaggrin mutation status were evaluated. Bacterial swabs were collected from the elbow crease and volar forearm in 148 infants at 3 months and 1 year of age, and the microbiome composition was characterized using 16S rRNA gene sequencing (V3-V4 region). 
